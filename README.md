@@ -12,7 +12,7 @@ Let g ∈ L²(ℝ) and let a, b > 0 with ab = 1. Put g_{m,n}(x) = e^{2πimbx} g(
 
 ## Proof
 
-The proof follows Battle's Heisenberg-commutator argument, in a derivative-free form. Modulation and translation are defined as operators on L² (`Ops.lean`), and the Heisenberg commutator is handled through group-level difference quotients with dominated convergence (`Dct.lean`, `Heis.lean`). The symmetry (m, n) ↦ (−m, −n) of the orthonormal basis, together with Parseval, shows that a certain inner product is real, which contradicts the commutator when both weighted integrals are finite (`Battle.lean`). The Fourier side uses that the Fourier transform turns translation into modulation, proved by density of Schwartz functions (`FourierShift.lean`).
+The proof follows Battle's Heisenberg-commutator argument, in a derivative-free form. Modulation and translation are defined as operators on L² (`Ops.lean`), and the Heisenberg commutator is handled through group-level difference quotients with dominated convergence (`Dct.lean`, `Heis.lean`). If both weighted integrals were finite, the position and frequency derivatives P, Q of g would exist in L² and the commutator identity would make ⟨P,Q⟩ − ⟨Q,P⟩ a nonzero multiple of ⟨g, g⟩. The symmetry (m, n) ↦ (−m, −n) of the orthonormal basis, together with Parseval, shows ⟨P,Q⟩ is real, so ⟨g, g⟩ = 0, contradicting ‖g‖ = 1 (g = g₀,₀ is a basis vector) (`Battle.lean`, `Proof.lean`). The Fourier side uses that the Fourier transform turns translation into modulation, proved by density of Schwartz functions (`FourierShift.lean`).
 
 ## Check it yourself
 
