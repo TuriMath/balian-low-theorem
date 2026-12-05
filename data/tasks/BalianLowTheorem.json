@@ -1,0 +1,14 @@
+{
+  "slug": "BalianLowTheorem",
+  "issue": "TuriMath/balian-low-theorem#1",
+  "tier": 3,
+  "source": "Balian 1981, Low 1985; Battle, Lett. Math. Phys. 15 (1988); Benedetto-Heil-Walnut 1994",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["MeasureTheory.Lp.fourierTransformₗᵢ", "SchwartzMap.denseRange_toLpCLM", "SchwartzMap.toLp_fourier_eq", "HilbertBasis.hasSum_inner_mul_inner", "MeasureTheory.tendsto_integral_filter_of_dominated_convergence", "Complex.norm_exp_I_mul_ofReal_sub_one_le", "MeasureTheory.Lp.compMeasurePreservingₗᵢ"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Derivative-free Battle argument: modulation/translation operators on L2, Heisenberg commutator via group-level difference quotients, reality of <P,Q> from the (m,n)->(-m,-n) symmetry of the ONB and Parseval. Fourier side needs F(Tr s f)=Mo(-s)F f (density of Schwartz). Helper files Ops/Dct/FourierShift/Heis/Battle; lemmas written by sub-agents, assembled and gated by Euler."
+}
