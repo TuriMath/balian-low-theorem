@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+a6195ea510c8f605ad51bb9383c421842e97ac40f8170568aba533721ea61ec4  Theorems/BalianLowTheorem/A.lean
+a4e12c880d3206cbd6ce3b19d2671a9110d951c9eebddaf9c880c96acca0fa99  Theorems/BalianLowTheorem/B.lean
+596b64477ca889b1a0a5ef38c0407ca282981b527e94e313abd6f68917717bbb  Theorems/BalianLowTheorem/Equiv.lean
